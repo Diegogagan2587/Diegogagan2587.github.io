@@ -20,11 +20,12 @@ const projects = [
     typeOfDev: 'Full-stack',
     date: '2026',
     description:
-      'A Rails app for tracking spending, planning bills, and managing tasks and habits.',
+      'A Rails app for tracking spending, planning bills, and managing tasks and habits. Its bill-payment workflow avoids recording the same expense twice.',
     descriptionDesk:
-      'I built OpenGrowth to bring spending reports, bill planning, tasks, and habits into one app. One workflow links a lender-paid bill to an existing expense instead of recording it twice. Undo removes the loan link without deleting the original charge.',
+      'I built OpenGrowth to bring spending reports, bill planning, tasks, and habits into one app. When a lender pays a bill directly, OpenGrowth records who covered it by linking the loan to the existing expense instead of creating a duplicate. Undo removes the loan link without deleting the original charge. The merged pull request includes automated tests for this behavior.',
     img: '/img/case-studies/opengrowth-screenshots.webp',
     imgAlt: 'OpenGrowth spending reports on desktop and mobile, beside the dark-mode tasks and habits dashboard',
+    liveVersion: 'https://growth.dvloper-z.com/',
     source: 'https://github.com/Diegogagan2587/open-growth',
     badges: [
       {
