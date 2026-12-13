@@ -120,6 +120,7 @@ PopUp.propTypes = {
     typeOfDev: PropTypes.string.isRequired,
     date: PropTypes.string.isRequired,
     img: PropTypes.string.isRequired,
+    imgAlt: PropTypes.string,
     descriptionDesk: PropTypes.string.isRequired,
     technologies: PropTypes.arrayOf(
       PropTypes.oneOfType([
