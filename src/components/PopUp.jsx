@@ -75,7 +75,7 @@ const PopUp = ({ project, handlePopUp }) => {
         >
           <img
             src={project.img}
-            alt={`Screenshot of ${project.name}`}
+            alt={project.imgAlt || `Screenshot of ${project.name}`}
             className="object-contain block w-auto h-auto max-w-full max-h-full"
           />
         </div>
