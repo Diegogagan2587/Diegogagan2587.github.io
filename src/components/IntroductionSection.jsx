@@ -45,7 +45,7 @@ const IntroductionSection = ({sectionRef, isActive}) => {
           `}
           >
             I&apos;m Diego Vidal,
-            <br />a Full-stack Web Developer.
+            <br />a Full-stack Ruby on Rails Developer.
           </h1>
           <p
             className={`text-base leading-6 text-[#344563]
