@@ -93,12 +93,16 @@ const PopUp = ({ project, handlePopUp }) => {
               </div>
             ) : (
               <div className="flex items-center justify-center gap-2">
-                <a href={project.liveVersion} target="_blank" rel="noreferrer">
-                  <Btn text="See Live" icon={SeeProjectIcon} />
-                </a>
-                <a href={project.source} target="_blank" rel="noreferrer">
-                  <Btn text="See Source" icon={SeeCodeIcon} />
-                </a>
+                {project.liveVersion && (
+                  <a href={project.liveVersion} target="_blank" rel="noreferrer">
+                    <Btn text="See Live" icon={SeeProjectIcon} />
+                  </a>
+                )}
+                {project.source && (
+                  <a href={project.source} target="_blank" rel="noreferrer">
+                    <Btn text="See Source" icon={SeeCodeIcon} />
+                  </a>
+                )}
               </div>
             )}
           </div>
