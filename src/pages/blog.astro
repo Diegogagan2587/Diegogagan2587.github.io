@@ -46,8 +46,20 @@ const posts = (await getCollection('blog')).sort(
 				font-size: 2.369rem;
 			}
 			ul li img {
+				display: block;
+				width: 100%;
+				aspect-ratio: 2 / 1;
+				object-fit: cover;
 				margin-bottom: 0.5rem;
 				border-radius: 12px;
+			}
+			.missing-cover {
+				width: 100%;
+				aspect-ratio: 2 / 1;
+				margin-bottom: 0.5rem;
+				border-radius: 12px;
+				background: radial-gradient(ellipse at 75% 25%, #d9ddff 0, transparent 45%),
+					linear-gradient(135deg, #eef0ff, #e7edf5);
 			}
 			ul li a {
 				display: block;
@@ -94,7 +106,11 @@ const posts = (await getCollection('blog')).sort(
 						posts.map((post) => (
 							<li>
 								<a href={`/${post.id}/`}>
-									<img width={720} height={360} src={post.data.heroImage} alt={post.data.heroAlt} />
+									{post.data.heroImage ? (
+										<img width={720} height={360} src={post.data.heroImage} alt={post.data.heroAlt} />
+									) : (
+										<div class="missing-cover" aria-hidden="true"></div>
+									)}
 									<h4 class="title">{post.data.title}</h4>
 									<p class="date">
 										<FormattedDate date={post.data.pubDate} />

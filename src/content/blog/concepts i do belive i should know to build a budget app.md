@@ -2,7 +2,6 @@
 title: concepts i do belive i should know to build a budget app
 description: Here I'm writing about concepts i do belive will use to bulit a Budget app, this is work in progress.
 pubDate: 2026-05-02
-heroImage: /blog-placeholder-2.jpg
 ---
 
 ## Domain Concepts
