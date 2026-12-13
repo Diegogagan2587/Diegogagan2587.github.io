@@ -1,12 +1,12 @@
 ---
-import BaseHead from '../components/BaseHead.astro';
-import Header from '../components/Header.astro';
-import Footer from '../components/Footer.astro';
-import { SITE_TITLE, SITE_DESCRIPTION } from '../consts';
-import { getCollection } from 'astro:content';
-import FormattedDate from '../components/FormattedDate.astro';
+import BaseHead from "../components/BaseHead.astro";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+import { SITE_TITLE, SITE_DESCRIPTION } from "../consts";
+import { getCollection } from "astro:content";
+import FormattedDate from "../components/FormattedDate.astro";
 
-const posts = (await getCollection('blog')).sort(
+const posts = (await getCollection("blog")).sort(
 	(a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
 );
 ---
@@ -39,9 +39,6 @@ const posts = (await getCollection('blog')).sort(
 				margin-bottom: 1rem;
 				text-align: center;
 			}
-			ul li:first-child img {
-				width: 100%;
-			}
 			ul li:first-child .title {
 				font-size: 2.369rem;
 			}
@@ -58,7 +55,12 @@ const posts = (await getCollection('blog')).sort(
 				aspect-ratio: 2 / 1;
 				margin-bottom: 0.5rem;
 				border-radius: 12px;
-				background: radial-gradient(ellipse at 75% 25%, #d9ddff 0, transparent 45%),
+				background:
+					radial-gradient(
+						ellipse at 75% 25%,
+						#d9ddff 0,
+						transparent 45%
+					),
 					linear-gradient(135deg, #eef0ff, #e7edf5);
 			}
 			ul li a {
@@ -102,23 +104,33 @@ const posts = (await getCollection('blog')).sort(
 		<main>
 			<section>
 				<ul>
-					{
-						posts.map((post) => (
-							<li>
-								<a href={`/${post.id}/`}>
-									{post.data.heroImage ? (
-										<img width={720} height={360} src={post.data.heroImage} alt={post.data.heroAlt} />
-									) : (
-										<div class="missing-cover" aria-hidden="true"></div>
-									)}
+					{posts.map((post) => (
+						<li>
+							<a href={`/${post.id}/`}>
+								{post.data.heroImage ? (
+									<img
+										width={720}
+										height={360}
+										src={post.data.heroImage}
+										alt={post.data.heroAlt}
+									/>
+								) : (
+									<div
+										class="missing-cover"
+										aria-hidden="true"
+									></div>
+								)}
+								<div>
 									<h4 class="title">{post.data.title}</h4>
 									<p class="date">
-										<FormattedDate date={post.data.pubDate} />
+										<FormattedDate
+											date={post.data.pubDate}
+										/>
 									</p>
-								</a>
-							</li>
-						))
-					}
+								</div>
+							</a>
+						</li>
+					))}
 				</ul>
 			</section>
 		</main>

@@ -32,5 +32,10 @@
   },
   "devDependencies": {
     "cspell": "^10.0.0"
+  },
+  "overrides": {
+    "@braindb/core": {
+      "better-sqlite3": "^13.2.0"
+    }
   }
 }

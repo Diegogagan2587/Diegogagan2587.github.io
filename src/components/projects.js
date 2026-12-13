@@ -15,6 +15,27 @@ const budgetApp = '/budget-app-live-demo.png';
 
 const projects = [
   {
+    name: 'OpenGrowth',
+    company: 'Personal project',
+    typeOfDev: 'Full-stack',
+    date: '2026',
+    description:
+      'A Rails app for tracking spending, planning bills, and managing tasks and habits. Its bill-payment workflow avoids recording the same expense twice.',
+    descriptionDesk:
+      'I built OpenGrowth to bring spending reports, bill planning, tasks, and habits into one app. When a lender pays a bill directly, OpenGrowth records who covered it by linking the loan to the existing expense instead of creating a duplicate. Undo removes the loan link without deleting the original charge. The merged pull request includes automated tests for this behavior.',
+    img: '/img/case-studies/opengrowth-screenshots.webp',
+    imgAlt: 'OpenGrowth spending reports on desktop and mobile, beside the dark-mode tasks and habits dashboard',
+    liveVersion: 'https://growth.dvloper-z.com/',
+    source: 'https://github.com/Diegogagan2587/open-growth',
+    badges: [
+      {
+        text: 'Merged PR #315',
+        href: 'https://github.com/Diegogagan2587/open-growth/pull/315',
+      },
+    ],
+    technologies: ['Ruby on Rails', 'PostgreSQL', 'Hotwire', 'Minitest'],
+  },
+  {
     name: 'Operational Analytics Dashboard',
     company: 'Professional Experience',
     typeOfDev: 'Full-stack',
