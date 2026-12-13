@@ -76,6 +76,33 @@ const { Content } = await render(post);
 	.blog-content pre {
 		margin: 1.25rem 0;
 	}
+	.blog-content table {
+		width: 100%;
+		margin: 1.5rem 0;
+		table-layout: fixed;
+		border-collapse: collapse;
+		background: #fff;
+		font-size: 0.9375rem;
+		line-height: 1.55;
+	}
+	.blog-content th,
+	.blog-content td {
+		border: 1px solid rgb(var(--gray-light));
+		padding: 0.65rem clamp(0.5rem, 2vw, 0.875rem);
+		vertical-align: top;
+		overflow-wrap: anywhere;
+	}
+	.blog-content th:not([align]) {
+		text-align: start;
+	}
+	.blog-content thead th {
+		background: #eef2ff;
+		color: rgb(var(--black));
+		font-weight: 600;
+	}
+	.blog-content tbody tr:nth-child(even) {
+		background: #f8f9fc;
+	}
 	.blog-content hr {
 		margin: 1.5rem 0;
 	}
