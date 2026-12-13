@@ -80,7 +80,7 @@ const ProjectCard = ({ project, index, isActive }) => {
         > 
           <img
             src={project.img}
-            alt={`Screenshot of ${project.name}`}
+            alt={project.imgAlt || `Screenshot of ${project.name}`}
             className={`
                 object-contain block mx-auto my-auto
                 w-auto h-auto max-w-full max-h-full rounded-lg
